@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827">
+<title>Zetta Shop — Universal do‘kon</title>
+<style>
+:root{--ink:#172033;--muted:#687386;--bg:#f4f6fa;--card:#fff;--brand:#172554;--accent:#f59e0b;--line:#e7eaf0;--green:#16865b;--danger:#d94848;--radius:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.topbar{background:#101827;color:white;padding:10px 16px;text-align:center;font-size:12px}.header{background:#fff;position:sticky;top:0;z-index:20;border-bottom:1px solid var(--line)}.head-inner{max-width:1180px;margin:auto;padding:14px 18px;display:flex;align-items:center;gap:14px}.logo{font-size:23px;font-weight:900;letter-spacing:-1px;color:var(--brand);white-space:nowrap}.logo span{color:var(--accent)}.search{flex:1;position:relative}.search input{width:100%;border:1px solid var(--line);background:#f7f8fb;border-radius:12px;padding:13px 15px 13px 42px;outline:none}.search:before{content:"⌕";position:absolute;left:14px;top:5px;font-size:28px;color:#8791a3}.head-actions{display:flex;gap:8px}.iconbtn{border:1px solid var(--line);background:white;border-radius:12px;padding:10px 12px;color:var(--ink);font-weight:700}.count{background:var(--accent);color:#111;border-radius:99px;padding:2px 6px;font-size:11px;margin-left:3px}.wrap{max-width:1180px;margin:auto;padding:22px 18px 70px}.hero{background:linear-gradient(115deg,#111d3e,#263c78 62%,#3b5590);color:#fff;border-radius:24px;padding:34px;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}.hero h1{font-size:clamp(27px,5vw,44px);line-height:1.08;margin:0 0 12px;max-width:600px}.hero p{color:#dce5ff;max-width:510px;margin:0 0 20px}.hero .cta{background:var(--accent);color:#191919;border:0;border-radius:12px;padding:13px 19px;font-weight:800}.hero-art{font-size:100px;filter:drop-shadow(0 12px 18px #0005)}.section-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:28px 0 14px}.section-head h2{font-size:22px;margin:0}.muted{color:var(--muted);font-size:13px}.cats{display:flex;gap:9px;overflow:auto;padding:2px 0 8px}.cat{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 15px;white-space:nowrap;color:#39445a}.cat.active{background:var(--brand);color:white;border-color:var(--brand)}.toolbar{display:flex;gap:9px;align-items:center}.toolbar select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px;color:var(--ink)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:15px}.product{background:var(--card);border:1px solid var(--line);border-radius:17px;padding:12px;min-width:0;position:relative;transition:.2s}.product:hover{transform:translateY(-3px);box-shadow:0 12px 28px #1b2a4610}.photo{height:150px;border-radius:13px;background:linear-gradient(135deg,#f1f4fa,#e8edf7);display:grid;place-items:center;font-size:64px;position:relative}.tag{position:absolute;left:9px;top:9px;background:#fff0d4;color:#8a5200;padding:5px 8px;border-radius:7px;font-size:11px;font-weight:800}.heart{position:absolute;right:9px;top:8px;border:0;background:#ffffffdf;border-radius:50%;width:32px;height:32px;font-size:17px}.pname{font-weight:750;margin:12px 0 6px;min-height:38px}.rating{font-size:12px;color:#9a6a13}.price{font-size:17px;font-weight:900;margin:7px 0}.old{font-size:12px;color:#9aa2af;text-decoration:line-through;margin-left:5px;font-weight:500}.add{width:100%;border:0;background:var(--brand);color:#fff;border-radius:10px;padding:11px;font-weight:750;margin-top:5px}.add:active,.primary:active{transform:scale(.98)}.empty{grid-column:1/-1;background:#fff;border:1px dashed #ccd3df;border-radius:16px;padding:30px;text-align:center;color:var(--muted)}.bottomnav{display:none}.drawer-back{position:fixed;inset:0;background:#10182777;z-index:40;display:none}.drawer-back.show{display:block}.drawer{position:absolute;right:0;top:0;height:100%;width:min(480px,100%);background:#fff;padding:22px;overflow:auto;box-shadow:-10px 0 30px #0002}.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:18px}.close{border:0;background:#f0f2f6;border-radius:10px;padding:9px 12px}.cartline{display:grid;grid-template-columns:52px 1fr auto;gap:10px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}.mini-photo{width:52px;height:52px;background:#f0f3f8;border-radius:10px;display:grid;place-items:center;font-size:27px}.qty{display:flex;align-items:center;gap:8px;margin-top:6px}.qty button{border:1px solid var(--line);background:#fff;border-radius:7px;width:26px;height:26px}.totalrow{display:flex;justify-content:space-between;padding:17px 0;font-weight:900;font-size:18px}.primary{width:100%;border:0;border-radius:12px;background:var(--accent);padding:14px;font-weight:900;color:#191919}.secondary{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 13px}.modal{position:fixed;inset:0;background:#10182788;z-index:50;display:none;align-items:center;justify-content:center;padding:15px}.modal.show{display:flex}.modalbox{background:#fff;border-radius:20px;padding:22px;width:min(560px,100%);max-height:92vh;overflow:auto}.modalbox h2{margin:0 0 15px}.field{margin:12px 0}.field label{display:block;font-size:13px;font-weight:750;margin-bottom:6px}.field input,.field textarea,.field select{width:100%;border:1px solid #dce1e9;border-radius:10px;padding:12px;outline:none;background:#fff}.field textarea{min-height:75px;resize:vertical}.payopt{display:flex;gap:10px;align-items:center;border:1px solid var(--line);padding:12px;border-radius:11px;margin:8px 0}.notice{background:#fff7e7;border:1px solid #f4dfb5;border-radius:11px;padding:11px;font-size:12px;color:#76521a;line-height:1.5}.footer{background:#101827;color:#d8deea;padding:30px 18px}.footer-inner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer strong{font-size:20px;color:#fff}.toast{position:fixed;bottom:22px;left:50%;transform:translateX(-50%);background:#172033;color:#fff;padding:12px 18px;border-radius:99px;z-index:80;display:none;max-width:90%;text-align:center}.toast.show{display:block}.hidden{display:none!important}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}.hero{padding:26px}.hero-art{font-size:75px}}
+@media(max-width:600px){.topbar{font-size:11px}.head-inner{padding:11px 12px;gap:8px;flex-wrap:wrap}.logo{font-size:20px}.search{order:3;flex-basis:100%}.head-actions{margin-left:auto}.iconbtn{padding:8px 10px}.wrap{padding:15px 12px 85px}.hero{padding:23px 19px;border-radius:18px}.hero-art{font-size:57px}.hero p{font-size:13px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product{padding:9px}.photo{height:125px;font-size:53px}.pname{font-size:13px;min-height:34px}.price{font-size:15px}.add{font-size:12px;padding:10px 5px}.section-head h2{font-size:19px}.toolbar select{max-width:130px;font-size:12px}.bottomnav{position:fixed;bottom:0;left:0;right:0;display:flex;justify-content:space-around;background:#fff;border-top:1px solid var(--line);padding:9px 4px calc(9px + env(safe-area-inset-bottom));z-index:25}.bottomnav button{border:0;background:none;color:#586276;font-size:11px;display:grid;gap:3px;justify-items:center}.bottomnav b{font-size:19px}.footer{padding-bottom:85px}}
+</style>
+</head>
+<body>
+<div class="topbar">🚚 Toshkent shahri bo‘ylab yetkazib berish · Uzcard va Humo</div>
+<header class="header">
+ <div class="head-inner">
+  <div class="logo">ZETTA<span>SHOP</span></div>
+  <div class="search"><input id="search" type="search" placeholder="Mahsulot nomini qidiring..." autocomplete="off"></div>
+  <div class="head-actions">
+   <button class="iconbtn" id="favBtn" aria-label="Sevimlilar">♡ <span id="favCount" class="count">0</span></button>
+   <button class="iconbtn" id="cartBtn" aria-label="Savatcha">🛒 <span id="cartCount" class="count">0</span></button>
+  </div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero">
+  <div><h1>Har kuningizga kerakli xarid — Zetta Shop’da</h1><p>Elektronika, kiyim-kechak, uy-ro‘zg‘or va boshqa ko‘plab mahsulotlar bir joyda.</p><button class="cta" onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'})">Xaridni boshlash →</button></div>
+  <div class="hero-art">🛍️</div>
+ </section>
+ <div class="section-head"><h2>Kategoriyalar</h2><span class="muted">O‘zingizga keraklisini tanlang</span></div>
+ <nav class="cats" id="categories"></nav>
+ <div class="section-head" id="catalog"><div><h2 id="catalogTitle">Barcha mahsulotlar</h2><div class="muted" id="resultCount"></div></div><div class="toolbar"><select id="sort"><option value="popular">Saralash</option><option value="low">Arzonidan</option><option value="high">Qimmatidan</option><option value="name">Nom bo‘yicha</option></select></div></div>
+ <section class="grid" id="products"></section>
+</main>
+<footer class="footer"><div class="footer-inner"><div><strong>ZETTA SHOP</strong><p>Qulay xarid. Ishonchli xizmat.</p></div><div><b>Yetkazib berish</b><p>Toshkent shahri bo‘ylab</p></div><div><b>To‘lov</b><p>Uzcard · Humo</p></div><div><b>Aloqa</b><p>Telegram orqali murojaat</p></div></div></footer>
+<nav class="bottomnav"><button onclick="window.scrollTo({top:0,behavior:'smooth'})"><b>⌂</b>Bosh sahifa</button><button onclick="document.getElementById('catalog').scrollIntoView({behavior:'smooth'})"><b>▦</b>Katalog</button><button onclick="showFavorites()"><b>♡</b>Sevimli</button><button onclick="openCart()"><b>🛒</b>Savatcha</button></nav>
+<div class="drawer-back" id="drawerBack"><aside class="drawer"><div class="drawer-head"><h2>🛒 Savatcha</h2><button class="close" onclick="closeCart()">✕</button></div><div id="cartLines"></div><div class="totalrow"><span>Jami</span><span id="cartTotal">0 so‘m</span></div><button class="primary" id="checkoutBtn">Buyurtma berish</button><p class="muted">Yetkazib berish narxi buyurtma tasdiqlanishidan oldin aniqlanadi.</p></aside></div>
+<div class="modal" id="checkoutModal"><div class="modalbox">
+ <div class="drawer-head"><h2>Buyurtmani rasmiylashtirish</h2><button class="close" onclick="closeCheckout()">✕</button></div>
+ <div class="notice">Hozircha buyurtma ma’lumotlari tayyorlanadi. Telegramga avtomatik yuborish uchun server manzili va bot sozlamasi keyingi bosqichda ulanadi. Karta ma’lumotlarini bu sahifaga kiritmang.</div>
+ <form id="orderForm">
+  <div class="field"><label for="customerName">Ismingiz</label><input id="customerName" required maxlength="70" placeholder="Ism familiya"></div>
+  <div class="field"><label for="customerPhone">Telefon raqamingiz</label><input id="customerPhone" required type="tel" placeholder="+998 90 123 45 67"></div>
+  <div class="field"><label for="district">Toshkent shahri tumani</label><select id="district" required><option value="">Tumanni tanlang</option><option>Bektemir</option><option>Chilonzor</option><option>Mirzo Ulug‘bek</option><option>Olmazor</option><option>Shayxontohur</option><option>Uchtepa</option><option>Yakkasaroy</option><option>Yashnobod</option><option>Yunusobod</option><option> Mirobod</option><option>Sergeli</option><option>Yangihayot</option></select></div>
+  <div class="field"><label for="address">To‘liq manzil</label><textarea id="address" required maxlength="300" placeholder="Ko‘cha, uy, xonadon, mo‘ljal"></textarea></div>
+  <div class="field"><label>To‘lov usuli</label><label class="payopt"><input type="radio" name="payment" value="Uzcard" checked> Uzcard</label><label class="payopt"><input type="radio" name="payment" value="Humo"> Humo</label></div>
+  <div class="field"><label for="comment">Izoh (ixtiyoriy)</label><textarea id="comment" maxlength="300" placeholder="Buyurtma bo‘yicha qo‘shimcha izoh"></textarea></div>
+  <div class="totalrow"><span>Mahsulotlar jami</span><span id="checkoutTotal">0 so‘m</span></div>
+  <button class="primary" type="submit">Buyurtmani yuborish</button>
+ </form>
+</div></div>
+<div class="toast" id="toast"></div>
+<script>
+/* ZETTA SHOP CONFIG
+   Telegram bot tokenini bu faylga hech qachon yozmang.
+   Keyingi bosqichda xavfsiz backend endpoint shu yerga ulanadi. */
+const ORDER_API_URL = ""; // Masalan: https://sizning-serveringiz.example/api/orders
+const CATEGORIES=["Barchasi","Elektronika","Kiyim-kechak","Oyoq kiyim","Uy-ro‘zg‘or","Go‘zallik","Bolalar","Sport","Avto","Boshqa"];
+const PRODUCTS=[
+{id:1,name:"Simsiz quloqchin",category:"Elektronika",price:129000,oldPrice:159000,emoji:"🎧",rating:4.8,badge:"Chegirma"},
+{id:2,name:"Aqlli soat",category:"Elektronika",price:249000,oldPrice:0,emoji:"⌚",rating:4.7,badge:"Yangi"},
+{id:3,name:"Portativ kolonka",category:"Elektronika",price:189000,oldPrice:219000,emoji:"🔊",rating:4.6},
+{id:4,name:"Erkaklar futbolkasi",category:"Kiyim-kechak",price:89000,oldPrice:0,emoji:"👕",rating:4.8},
+{id:5,name:"Ayollar sumkasi",category:"Kiyim-kechak",price:179000,oldPrice:199000,emoji:"👜",rating:4.7},
+{id:6,name:"Sport krossovka",category:"Oyoq kiyim",price:289000,oldPrice:0,emoji:"👟",rating:4.9},
+{id:7,name:"Stol chirog‘i",category:"Uy-ro‘zg‘or",price:99000,oldPrice:119000,emoji:"💡",rating:4.5},
+{id:8,name:"Termos",category:"Uy-ro‘zg‘or",price:79000,oldPrice:0,emoji:"🥤",rating:4.6},
+{id:9,name:"Yuz parvarishi to‘plami",category:"Go‘zallik",price:145000,oldPrice:0,emoji:"🧴",rating:4.8},
+{id:10,name:"Bolalar ryukzagi",category:"Bolalar",price:115000,oldPrice:0,emoji:"🎒",rating:4.7},
+{id:11,name:"Sport sumkasi",category:"Sport",price:135000,oldPrice:0,emoji:"🏋️",rating:4.5},
+{id:12,name:"Avto telefon ushlagich",category:"Avto",price:65000,oldPrice:0,emoji:"🚗",rating:4.6}
+];
+const money=n=>new Intl.NumberFormat("uz-UZ").format(n)+" so‘m";
+const read=(key,fallback)=>{try{return JSON.parse(localStorage.getItem(key))??fallback}catch{return fallback}};
+let cart=read("zetta_cart",{}),favorites=read("zetta_favs",[]),activeCategory="Barchasi",favoritesOnly=false;
+const $=id=>document.getElementById(id);
+function save(){localStorage.setItem("zetta_cart",JSON.stringify(cart));localStorage.setItem("zetta_favs",JSON.stringify(favorites));}
+function toast(msg){$("toast").textContent=msg;$("toast").classList.add("show");setTimeout(()=>$("toast").classList.remove("show"),2300)}
+function renderCategories(){$("categories").innerHTML=CATEGORIES.map(c=>`<button class="cat ${c===activeCategory?"active":""}" data-cat="${c}">${c}</button>`).join("");$("categories").querySelectorAll("button").forEach(b=>b.addEventListener("click",()=>{activeCategory=b.dataset.cat;favoritesOnly=false;renderCategories();renderProducts()}))}
+function renderProducts(){
+ let q=$("search").value.trim().toLocaleLowerCase("uz");
+ let list=PRODUCTS.filter(p=>(activeCategory==="Barchasi"||p.category===activeCategory)&&(!favoritesOnly||favorites.includes(p.id))&&p.name.toLocaleLowerCase("uz").includes(q));
+ const sort=$("sort").value;if(sort==="low")list.sort((a,b)=>a.price-b.price);if(sort==="high")list.sort((a,b)=>b.price-a.price);if(sort==="name")list.sort((a,b)=>a.name.localeCompare(b.name,"uz"));
+ $("catalogTitle").textContent=favoritesOnly?"Sevimli mahsulotlar":activeCategory==="Barchasi"?"Barcha mahsulotlar":activeCategory;
+ $("resultCount").textContent=list.length+" ta mahsulot";
+ $("products").innerHTML=list.length?list.map(p=>`<article class="product"><div class="photo">${p.emoji}${p.badge?`<span class="tag">${p.badge}</span>`:""}<button class="heart" data-fav="${p.id}" aria-label="Sevimliga qo‘shish">${favorites.includes(p.id)?"♥":"♡"}</button></div><div class="pname">${p.name}</div><div class="rating">★ ${p.rating.toFixed(1)} · Mavjud</div><div class="price">${money(p.price)} ${p.oldPrice?`<span class="old">${money(p.oldPrice)}</span>`:""}</div><button class="add" data-add="${p.id}">Savatchaga qo‘shish</button></article>`).join(""):`<div class="empty">Bu bo‘limda mahsulot topilmadi.</div>`;
+ $("products").querySelectorAll("[data-add]").forEach(b=>b.addEventListener("click",()=>addToCart(+b.dataset.add)));
+ $("products").querySelectorAll("[data-fav]").forEach(b=>b.addEventListener("click",()=>toggleFav(+b.dataset.fav)));
+}
+function addToCart(id){cart[id]=(cart[id]||0)+1;save();renderCart();toast("Mahsulot savatchaga qo‘shildi")}
+function toggleFav(id){favorites=favorites.includes(id)?favorites.filter(x=>x!==id):[...favorites,id];save();renderProducts();renderCounts()}
+function renderCounts(){$("cartCount").textContent=Object.values(cart).reduce((a,b)=>a+b,0);$("favCount").textContent=favorites.length}
+function cartTotal(){return Object.entries(cart).reduce((sum,[id,n])=>sum+(PRODUCTS.find(p=>p.id===+id)?.price||0)*n,0)}
+function renderCart(){let entries=Object.entries(cart).filter(([id,n])=>n>0);$("cartLines").innerHTML=entries.length?entries.map(([id,n])=>{let p=PRODUCTS.find(x=>x.id===+id);return `<div class="cartline"><div class="mini-photo">${p.emoji}</div><div><b>${p.name}</b><div class="muted">${money(p.price)}</div><div class="qty"><button data-dec="${id}">−</button><span>${n}</span><button data-inc="${id}">+</button></div></div><b>${money(p.price*n)}</b></div>`}).join(""):`<div class="empty">Savatchangiz hozircha bo‘sh 🛒</div>`;$("cartTotal").textContent=money(cartTotal());$("checkoutTotal").textContent=money(cartTotal());$("cartLines").querySelectorAll("[data-inc]").forEach(b=>b.onclick=()=>addToCart(+b.dataset.inc));$("cartLines").querySelectorAll("[data-dec]").forEach(b=>b.onclick=()=>{let id=b.dataset.dec;cart[id]--;if(cart[id]<=0)delete cart[id];save();renderCart();renderCounts()});renderCounts()}
+function openCart(){$("drawerBack").classList.add("show");renderCart()}function closeCart(){$("drawerBack").classList.remove("show")}
+function showFavorites(){favoritesOnly=true;activeCategory="Barchasi";renderCategories();renderProducts();$("catalog").scrollIntoView({behavior:"smooth"})}
+function closeCheckout(){$("checkoutModal").classList.remove("show")}
+$("cartBtn").onclick=openCart;$("favBtn").onclick=showFavorites;$("drawerBack").addEventListener("click",e=>{if(e.target===$("drawerBack"))closeCart()});
+$("checkoutBtn").onclick=()=>{if(!Object.keys(cart).length){toast("Avval mahsulot tanlang");return}closeCart();$("checkoutModal").classList.add("show")};
+$("search").addEventListener("input",()=>{favoritesOnly=false;renderProducts()});$("sort").addEventListener("change",renderProducts);
+$("orderForm").addEventListener("submit",async e=>{
+ e.preventDefault();if(!Object.keys(cart).length){toast("Savatcha bo‘sh");return}
+ const order={customer:{name:$("customerName").value.trim(),phone:$("customerPhone").value.trim(),district:$("district").value,address:$("address").value.trim(),comment:$("comment").value.trim()},payment:document.querySelector('input[name="payment"]:checked').value,items:Object.entries(cart).map(([id,qty])=>{const p=PRODUCTS.find(x=>x.id===+id);return {id:p.id,name:p.name,price:p.price,quantity:qty}}),total:cartTotal(),currency:"UZS",createdAt:new Date().toISOString()};
+ if(!/^\+?998[\s-]?\d{2}[\s-]?\d{3}[\s-]?\d{2}[\s-]?\d{2}$/.test(order.customer.phone.replace(/[()]/g,""))){toast("Telefon raqamini +998 formatida kiriting");return}
+ if(ORDER_API_URL){
+  try{const res=await fetch(ORDER_API_URL,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(order)});if(!res.ok)throw new Error("server");toast("Buyurtma yuborildi!");}
+  catch(err){toast("Buyurtma serverga yuborilmadi. Qayta urinib ko‘ring.");return}
+ }else{
+  const text=["ZETTA SHOP — BUYURTMA","Ism: "+order.customer.name,"Telefon: "+order.customer.phone,"Tuman: "+order.customer.district,"Manzil: "+order.customer.address,"To‘lov: "+order.payment,"Mahsulotlar:",...order.items.map(x=>x.name+" × "+x.quantity+" — "+money(x.price*x.quantity)),"Jami: "+money(order.total),"Izoh: "+order.customer.comment].join("\n");
+  try{await navigator.clipboard.writeText(text);toast("Buyurtma matni nusxalandi. Telegram administratoriga yuborish uchun tayyor.")}catch{window.prompt("Buyurtma matnini nusxalang:",text)}
+ }
+ cart={};save();renderCart();closeCheckout();$("orderForm").reset();
+});
+renderCategories();renderProducts();renderCart();
+</script>
+</body>
+</html>
